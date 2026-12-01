@@ -21,7 +21,7 @@ Two peer-reviewed publications (first author in *MDPI Computers*, co-author in *
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=SehmusYakut&theme=github-dark-blue&hide_border=true" />
 </p>
 <p align="left">
-  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SehmusYakut&theme=github-compact&hide_border=true&area=true" />
+  <img alt="Contribution graph" src="https://ghchart.rshah.org/2f81f7/SehmusYakut" width="100%" />
 </p>
 
 ---
