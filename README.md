@@ -2,14 +2,14 @@
 
 <p align="left">
   <a href="https://github.com/SehmusYakut">
-    <img alt="avatar" src="https://github.com/SehmusYakut.png" width="96" style="border-radius:12px">
+    <img alt="avatar" src="https://github.com/SehmusYakut.png" width="96">
   </a>
   <br>
   <strong>AI Engineer — LLM, RAG & Applied AI</strong><br>
-  <sub>RAG · Knowledge Graphs · LLM Orchestration · Data Pipelines · İstanbul, Türkiye</sub>
+  <sub>RAG · Knowledge Graphs · LLM Orchestration · Data Pipelines · Mobile · İstanbul, Türkiye</sub>
 </p>
 
-I build LLM systems for production: retrieval-augmented generation, knowledge graphs, LLM orchestration and the data pipelines behind them. I like owning things end to end, from requirements and architecture to containerized deployment. Most recently I built **[Vortex Atlas](https://vortexatlas.com.tr)**, a live LLM platform, as its sole engineer.
+I build LLM systems for production: retrieval-augmented generation, knowledge graphs, LLM orchestration and the data pipelines behind them. I like owning things end to end, from requirements and architecture to deployment. I've shipped three live products: **[Vortex Atlas](https://vortexatlas.com.tr)** (LLM analysis platform, built as its sole engineer), **[Vortex Rüya](https://vortexruya.com)** (AI dream-analysis web app on Cloudflare's edge) and **Akademos** (AI-powered YKS study app on the [App Store](https://apps.apple.com/tr/app/akademos/id6809923208) and [Google Play](https://play.google.com/store/apps/details?id=com.akademos.mobil)).
 
 Two peer-reviewed publications (first author in *MDPI Computers*, co-author in *Springer LNCS*). B.Sc. Computer Engineering, Yıldız Technical University.
 
@@ -17,20 +17,12 @@ Two peer-reviewed publications (first author in *MDPI Computers*, co-author in *
 
 ## 📊 GitHub Activity
 
-<!-- Generated daily by .github/workflows/profile-metrics.yml. Includes private repositories and private contributions. -->
 <p align="left">
-  <img alt="GitHub metrics" src="https://raw.githubusercontent.com/SehmusYakut/SehmusYakut/main/metrics/stats.svg" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=SehmusYakut&theme=github-dark-blue&hide_border=true" />
 </p>
 <p align="left">
-  <img alt="Top languages" src="https://raw.githubusercontent.com/SehmusYakut/SehmusYakut/main/metrics/languages.svg" />
-  <img alt="Contribution calendar and streak" src="https://raw.githubusercontent.com/SehmusYakut/SehmusYakut/main/metrics/isocalendar.svg" />
+  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SehmusYakut&theme=github-compact&hide_border=true&area=true" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SehmusYakut/SehmusYakut/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SehmusYakut/SehmusYakut/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/SehmusYakut/SehmusYakut/output/github-snake.svg" />
-</picture>
 
 ---
 
@@ -38,6 +30,8 @@ Two peer-reviewed publications (first author in *MDPI Computers*, co-author in *
 
 | Project | What it is | Stack | Link |
 |---|---|---|---|
+| **Akademos** | AI-powered study app for Türkiye's YKS (TYT/AYT) exam, live on iOS and Android. Gemini-based study coach with a topic-dependency map, live Pomodoro study rooms, Q&A community, smart mistake notebook, mock-exam net tracking, ranking estimator and offline-first sync. | Flutter · Dart · Firebase · Hive · Gemini API · Codemagic | [App Store](https://apps.apple.com/tr/app/akademos/id6809923208) · [Google Play](https://play.google.com/store/apps/details?id=com.akademos.mobil) |
+| **Vortex Rüya** | AI dream-analysis web app, live in production. Text or voice input, streamed analysis built on cost-aware OpenAI model routing and prompt caching, encrypted dream archive, editor-reviewed anonymous sharing, installable as a PWA. Fully serverless on Cloudflare. | Next.js · TypeScript · Cloudflare Workers · D1 · OpenAI API | [vortexruya.com](https://vortexruya.com) |
 | **Vortex Atlas** | AI-powered analysis platform, live in production. Multi-stage LLM pipeline, RAG with semantic search and verbatim source quoting, streamed results over SSE. Built solo from idea to launch in ~10 weeks. | OpenAI API · NestJS · Prisma · PostgreSQL · Redis · BullMQ · Docker | [vortexatlas.com.tr](https://vortexatlas.com.tr) |
 | **Motorcycle Blind-Spot Detection** | Real-time computer vision system that detects vehicles in a rider's blind spot and warns visually, designed for low-cost hardware. Team lead of 5, **TÜBİTAK 2209-A funded**. | Python · Object Detection · OpenCV | — |
 | **Facial Stress & Fatigue Recognition** | Fine-tuned ViT and BEiT on FERPlus, benchmarked against CNN baselines. Published in Springer LNCS (ICCSA 2025). | PyTorch · Transformers · ViT · BEiT | [Repo](https://github.com/tahayf/Facial-Stress-and-Fatigue-Recognition-via-Emotion-Weighting-A-Deep-Learning-Approach) |
@@ -87,6 +81,7 @@ Two peer-reviewed publications (first author in *MDPI Computers*, co-author in *
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/Neo4j-4581C3?logo=neo4j&logoColor=white" />
 <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white" />
 
 **Software & DevOps**<br>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
@@ -94,6 +89,8 @@ Two peer-reviewed publications (first author in *MDPI Computers*, co-author in *
 <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white" />
 <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
